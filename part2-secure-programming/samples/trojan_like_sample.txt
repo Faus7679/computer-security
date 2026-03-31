@@ -1,0 +1,3 @@
+This is a harmless training sample used for static analysis.
+Possible indicators: CreateRemoteThread, VirtualAlloc, RunDLL32, keylogger.
+The content is plain text and does not execute any code.

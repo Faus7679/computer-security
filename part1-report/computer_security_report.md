@@ -1,0 +1,26 @@
+# Cover Page
+
+**Title:** Computer Security Report  
+**Course:** Computer Security  
+**Topic:** Understanding Computer Security and Secure Software Development  
+**Date:** March 24, 2026
+
+# Computer Security
+
+Computer security is the practice of protecting computer systems, networks, programs, and data from unauthorized access, misuse, disruption, or destruction. It is broader than just stopping hackers. Effective computer security combines policies, technical controls, secure engineering practices, monitoring, and user awareness. Organizations need different kinds of security because threats target different layers of the computing environment, from physical devices to software applications and confidential information.
+
+One major type is **cybersecurity**, which focuses on protecting connected systems, networks, and online services from digital attacks. A real-world example is the 2017 **WannaCry ransomware** outbreak, which spread globally by exploiting a Windows vulnerability and disrupted hospitals, businesses, and public services. Another example is the 2021 **Colonial Pipeline** ransomware attack, which interrupted fuel operations in the United States and showed how cyberattacks can affect critical infrastructure.
+
+A second type is **information or data security**, which protects sensitive information from being exposed, altered, or stolen. One example is the **Equifax data breach** in 2017, where attackers accessed personal information, including Social Security numbers, of millions of people. Another example is the 2013 **Target breach**, where payment card data and customer information were stolen, demonstrating the importance of data encryption, access control, and monitoring.
+
+A third type is **hardware security**, which concerns the protection of physical devices and embedded components against tampering, theft, and hardware-level exploitation. One example is the **Spectre and Meltdown** processor vulnerabilities disclosed in 2018; they revealed weaknesses in modern CPU architecture that could expose protected memory. Another example is **ATM skimming attacks**, where criminals add malicious hardware to payment terminals or ATMs to steal card data and PINs. These incidents show that hardware itself can become a security weakness if not designed and protected carefully.
+
+A fourth type is **software security**, which focuses on building applications that resist misuse, injection attacks, privilege abuse, and other vulnerabilities. One example is the **Log4Shell** vulnerability in 2021, a critical flaw in the Log4j Java logging library that allowed remote code execution in many systems. Another example is the **SolarWinds supply-chain attack**, where attackers compromised software updates to distribute malicious code to customers. These cases show that insecure software can create risk at massive scale.
+
+Developing secure software depends on selecting sound **process models** and disciplined **process activities**. Common process models include the **Waterfall model**, which proceeds through sequential phases and works best when requirements are stable; the **Iterative model**, which improves the product through repeated cycles; the **Spiral model**, which emphasizes risk analysis in each cycle; and **Agile methods**, which deliver software incrementally and adapt quickly to change. Key process activities across these models include requirements gathering, system and software design, implementation, testing, deployment, and maintenance. Security should be included in each activity rather than added at the end.
+
+To improve software development quality, organizations use **process improvement strategies** such as secure coding standards, code reviews, automated testing, threat modeling, security training, and continuous integration pipelines with static and dependency scanning. Frameworks such as **Capability Maturity Model Integration (CMMI)**, **DevSecOps**, and regular retrospective reviews also help teams strengthen consistency and reduce defects over time.
+
+The steps to develop a secure program begin with defining security requirements and identifying assets, threats, and compliance needs. Next, developers perform threat modeling and design controls such as authentication, authorization, input validation, encryption, and logging. During implementation, programmers follow secure coding practices, use trusted libraries, and avoid unsafe assumptions. After coding, the software is tested with unit tests, integration tests, static analysis, dynamic analysis, and security-focused reviews. Before release, the system should be hardened, documented, and validated. After deployment, monitoring, patch management, incident response, and periodic reassessment are necessary to keep the program secure as threats evolve.
+
+In summary, computer security covers multiple domains, each addressing different risks to systems and information. Cybersecurity, data security, hardware security, and software security are all essential, and each has produced important real-world lessons. Secure software development requires disciplined process models, strong development activities, and continuous improvement. Most importantly, security must be treated as a full lifecycle responsibility, not a final checklist item.

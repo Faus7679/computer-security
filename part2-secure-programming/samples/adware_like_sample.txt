@@ -1,0 +1,3 @@
+This harmless sample includes words commonly associated with adware.
+Indicators: advertisement, popup, browser helper, tracking cookie.
+No executable content is present in this file.
